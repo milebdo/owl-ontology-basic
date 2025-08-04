@@ -1,0 +1,264 @@
+{
+  "nodes": [
+    {
+      "id": "showcase#Employee",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Employee",
+        "rdf-schema#comment": "A company employee"
+      }
+    },
+    {
+      "id": "showcase#Department",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Department",
+        "rdf-schema#comment": "A company department"
+      }
+    },
+    {
+      "id": "showcase#Project",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Project",
+        "rdf-schema#comment": "A company project"
+      }
+    },
+    {
+      "id": "showcase#Skill",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Skill",
+        "rdf-schema#comment": "Employee skills"
+      }
+    },
+    {
+      "id": "showcase",
+      "labels": [
+        "Individual",
+        "owl#Ontology"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "showcase#worksIn",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "works in",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://example.org/showcase#Department"
+      }
+    },
+    {
+      "id": "showcase#manages",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "manages",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://example.org/showcase#Project"
+      }
+    },
+    {
+      "id": "showcase#hasSkill",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "has skill",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://example.org/showcase#Skill"
+      }
+    },
+    {
+      "id": "showcase#reportsTo",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "reports to",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://example.org/showcase#Employee"
+      }
+    },
+    {
+      "id": "showcase#employeeId",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "employee ID",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "showcase#salary",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "salary",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    },
+    {
+      "id": "showcase#departmentName",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "department name",
+        "rdf-schema#domain": "http://example.org/showcase#Department",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "showcase#projectName",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "project name",
+        "rdf-schema#domain": "http://example.org/showcase#Project",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "showcase#john",
+      "labels": [
+        "Individual",
+        "showcase#Employee"
+      ],
+      "properties": {
+        "showcase#employeeId": "E001",
+        "showcase#salary": "75000",
+        "showcase#worksIn": "http://example.org/showcase#it_dept",
+        "showcase#manages": "http://example.org/showcase#web_project",
+        "showcase#hasSkill": "http://example.org/showcase#java_skill"
+      }
+    },
+    {
+      "id": "showcase#it_dept",
+      "labels": [
+        "Individual",
+        "showcase#Department"
+      ],
+      "properties": {
+        "showcase#departmentName": "Information Technology"
+      }
+    },
+    {
+      "id": "showcase#web_project",
+      "labels": [
+        "Individual",
+        "showcase#Project"
+      ],
+      "properties": {
+        "showcase#projectName": "Web Application"
+      }
+    },
+    {
+      "id": "showcase#java_skill",
+      "labels": [
+        "Individual",
+        "showcase#Skill"
+      ],
+      "properties": {
+        "showcase#skillName": "Java Programming"
+      }
+    },
+    {
+      "id": "showcase#employeeId",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "employee ID",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "showcase#salary",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "salary",
+        "rdf-schema#domain": "http://example.org/showcase#Employee",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    },
+    {
+      "id": "showcase#departmentName",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "department name",
+        "rdf-schema#domain": "http://example.org/showcase#Department",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "showcase#projectName",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "project name",
+        "rdf-schema#domain": "http://example.org/showcase#Project",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start": "showcase#john",
+      "end": "showcase#it_dept",
+      "type": "showcase#worksIn",
+      "properties": {}
+    },
+    {
+      "start": "showcase#john",
+      "end": "showcase#web_project",
+      "type": "showcase#manages",
+      "properties": {}
+    },
+    {
+      "start": "showcase#john",
+      "end": "showcase#java_skill",
+      "type": "showcase#hasSkill",
+      "properties": {}
+    }
+  ]
+}

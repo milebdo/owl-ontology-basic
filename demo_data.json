@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "person1",
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "name": "Alice Johnson",
+        "age": "30",
+        "occupation": "Software Engineer",
+        "city": "San Francisco"
+      }
+    },
+    {
+      "id": "person2",
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "name": "Bob Smith",
+        "age": "35",
+        "occupation": "Data Scientist",
+        "city": "New York"
+      }
+    },
+    {
+      "id": "person3",
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "name": "Carol Davis",
+        "age": "28",
+        "occupation": "Product Manager",
+        "city": "San Francisco"
+      }
+    },
+    {
+      "id": "person4",
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "name": "David Wilson",
+        "age": "32",
+        "occupation": "Software Engineer",
+        "city": "Seattle"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start": "person1",
+      "end": "person3",
+      "type": "knows",
+      "properties": {}
+    },
+    {
+      "start": "person2",
+      "end": "person4",
+      "type": "knows",
+      "properties": {}
+    },
+    {
+      "start": "person1",
+      "end": "person2",
+      "type": "knows",
+      "properties": {}
+    },
+    {
+      "start": "person1",
+      "end": "person4",
+      "type": "colleague",
+      "properties": {}
+    },
+    {
+      "start": "person3",
+      "end": "person4",
+      "type": "colleague",
+      "properties": {}
+    },
+    {
+      "start": "person2",
+      "end": "person3",
+      "type": "knows",
+      "properties": {}
+    }
+  ]
+}

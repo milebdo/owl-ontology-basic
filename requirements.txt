@@ -1,0 +1,6 @@
+rdflib>=7.0.0
+neo4j>=5.15.0
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.7.0
+networkx>=3.0 

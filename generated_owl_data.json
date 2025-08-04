@@ -1,0 +1,532 @@
+{
+  "nodes": [
+    {
+      "id": "ontology#Person",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Person",
+        "rdf-schema#comment": "A human being"
+      }
+    },
+    {
+      "id": "ontology#Organization",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Organization",
+        "rdf-schema#comment": "An organization or company"
+      }
+    },
+    {
+      "id": "ontology#Project",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Project",
+        "rdf-schema#comment": "A project or initiative"
+      }
+    },
+    {
+      "id": "ontology#Skill",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Skill",
+        "rdf-schema#comment": "A skill or competency"
+      }
+    },
+    {
+      "id": "ontology",
+      "labels": [
+        "Individual",
+        "owl#Ontology"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "ontology#worksFor",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "works for",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Organization"
+      }
+    },
+    {
+      "id": "ontology#knows",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "knows",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Person"
+      }
+    },
+    {
+      "id": "ontology#manages",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "manages",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Project"
+      }
+    },
+    {
+      "id": "ontology#hasSkill",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "has skill",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Skill"
+      }
+    },
+    {
+      "id": "ontology#colleague",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "colleague",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Person"
+      }
+    },
+    {
+      "id": "ontology#knows",
+      "labels": [
+        "Individual",
+        "owl#SymmetricProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "knows",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Person"
+      }
+    },
+    {
+      "id": "ontology#colleague",
+      "labels": [
+        "Individual",
+        "owl#SymmetricProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "colleague",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://example.org/ontology#Person"
+      }
+    },
+    {
+      "id": "ontology#name",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "name",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#age",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "age",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    },
+    {
+      "id": "ontology#occupation",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "occupation",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#city",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "city",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#organizationName",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "organization name",
+        "rdf-schema#domain": "http://example.org/ontology#Organization",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#projectName",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "project name",
+        "rdf-schema#domain": "http://example.org/ontology#Project",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#skillName",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "skill name",
+        "rdf-schema#domain": "http://example.org/ontology#Skill",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#alice",
+      "labels": [
+        "Individual",
+        "ontology#Person"
+      ],
+      "properties": {
+        "ontology#name": "Alice Johnson",
+        "ontology#age": "30",
+        "ontology#occupation": "Software Engineer",
+        "ontology#city": "San Francisco",
+        "ontology#worksFor": "http://example.org/ontology#acme_corp",
+        "ontology#knows": "http://example.org/ontology#carol",
+        "ontology#manages": "http://example.org/ontology#project_alpha",
+        "ontology#hasSkill": "http://example.org/ontology#python_skill",
+        "ontology#colleague": "http://example.org/ontology#david"
+      }
+    },
+    {
+      "id": "ontology#bob",
+      "labels": [
+        "Individual",
+        "ontology#Person"
+      ],
+      "properties": {
+        "ontology#name": "Bob Smith",
+        "ontology#age": "35",
+        "ontology#occupation": "Data Scientist",
+        "ontology#city": "New York",
+        "ontology#worksFor": "http://example.org/ontology#tech_inc",
+        "ontology#knows": "http://example.org/ontology#david",
+        "ontology#manages": "http://example.org/ontology#project_beta",
+        "ontology#hasSkill": "http://example.org/ontology#ml_skill"
+      }
+    },
+    {
+      "id": "ontology#carol",
+      "labels": [
+        "Individual",
+        "ontology#Person"
+      ],
+      "properties": {
+        "ontology#name": "Carol Davis",
+        "ontology#age": "28",
+        "ontology#occupation": "Product Manager",
+        "ontology#city": "San Francisco",
+        "ontology#worksFor": "http://example.org/ontology#acme_corp",
+        "ontology#knows": "http://example.org/ontology#david",
+        "ontology#colleague": "http://example.org/ontology#david"
+      }
+    },
+    {
+      "id": "ontology#david",
+      "labels": [
+        "Individual",
+        "ontology#Person"
+      ],
+      "properties": {
+        "ontology#name": "David Wilson",
+        "ontology#age": "32",
+        "ontology#occupation": "Software Engineer",
+        "ontology#city": "Seattle",
+        "ontology#worksFor": "http://example.org/ontology#tech_inc",
+        "ontology#hasSkill": "http://example.org/ontology#python_skill"
+      }
+    },
+    {
+      "id": "ontology#acme_corp",
+      "labels": [
+        "Individual",
+        "ontology#Organization"
+      ],
+      "properties": {
+        "ontology#organizationName": "Acme Corporation"
+      }
+    },
+    {
+      "id": "ontology#tech_inc",
+      "labels": [
+        "Individual",
+        "ontology#Organization"
+      ],
+      "properties": {
+        "ontology#organizationName": "Tech Innovations Inc"
+      }
+    },
+    {
+      "id": "ontology#project_alpha",
+      "labels": [
+        "Individual",
+        "ontology#Project"
+      ],
+      "properties": {
+        "ontology#projectName": "Project Alpha"
+      }
+    },
+    {
+      "id": "ontology#project_beta",
+      "labels": [
+        "Individual",
+        "ontology#Project"
+      ],
+      "properties": {
+        "ontology#projectName": "Project Beta"
+      }
+    },
+    {
+      "id": "ontology#python_skill",
+      "labels": [
+        "Individual",
+        "ontology#Skill"
+      ],
+      "properties": {
+        "ontology#skillName": "Python Programming"
+      }
+    },
+    {
+      "id": "ontology#ml_skill",
+      "labels": [
+        "Individual",
+        "ontology#Skill"
+      ],
+      "properties": {
+        "ontology#skillName": "Machine Learning"
+      }
+    },
+    {
+      "id": "ontology#name",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "name",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#age",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "age",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    },
+    {
+      "id": "ontology#occupation",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "occupation",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#city",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "city",
+        "rdf-schema#domain": "http://example.org/ontology#Person",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#organizationName",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "organization name",
+        "rdf-schema#domain": "http://example.org/ontology#Organization",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#projectName",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "project name",
+        "rdf-schema#domain": "http://example.org/ontology#Project",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "ontology#skillName",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "skill name",
+        "rdf-schema#domain": "http://example.org/ontology#Skill",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start": "ontology#alice",
+      "end": "ontology#acme_corp",
+      "type": "ontology#worksFor",
+      "properties": {}
+    },
+    {
+      "start": "ontology#carol",
+      "end": "ontology#acme_corp",
+      "type": "ontology#worksFor",
+      "properties": {}
+    },
+    {
+      "start": "ontology#bob",
+      "end": "ontology#tech_inc",
+      "type": "ontology#worksFor",
+      "properties": {}
+    },
+    {
+      "start": "ontology#david",
+      "end": "ontology#tech_inc",
+      "type": "ontology#worksFor",
+      "properties": {}
+    },
+    {
+      "start": "ontology#alice",
+      "end": "ontology#bob",
+      "type": "ontology#knows",
+      "properties": {}
+    },
+    {
+      "start": "ontology#alice",
+      "end": "ontology#carol",
+      "type": "ontology#knows",
+      "properties": {}
+    },
+    {
+      "start": "ontology#bob",
+      "end": "ontology#carol",
+      "type": "ontology#knows",
+      "properties": {}
+    },
+    {
+      "start": "ontology#bob",
+      "end": "ontology#david",
+      "type": "ontology#knows",
+      "properties": {}
+    },
+    {
+      "start": "ontology#carol",
+      "end": "ontology#david",
+      "type": "ontology#knows",
+      "properties": {}
+    },
+    {
+      "start": "ontology#alice",
+      "end": "ontology#project_alpha",
+      "type": "ontology#manages",
+      "properties": {}
+    },
+    {
+      "start": "ontology#bob",
+      "end": "ontology#project_beta",
+      "type": "ontology#manages",
+      "properties": {}
+    },
+    {
+      "start": "ontology#alice",
+      "end": "ontology#python_skill",
+      "type": "ontology#hasSkill",
+      "properties": {}
+    },
+    {
+      "start": "ontology#david",
+      "end": "ontology#python_skill",
+      "type": "ontology#hasSkill",
+      "properties": {}
+    },
+    {
+      "start": "ontology#bob",
+      "end": "ontology#ml_skill",
+      "type": "ontology#hasSkill",
+      "properties": {}
+    },
+    {
+      "start": "ontology#alice",
+      "end": "ontology#david",
+      "type": "ontology#colleague",
+      "properties": {}
+    },
+    {
+      "start": "ontology#carol",
+      "end": "ontology#david",
+      "type": "ontology#colleague",
+      "properties": {}
+    }
+  ]
+}

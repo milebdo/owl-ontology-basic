@@ -1,0 +1,255 @@
+{
+  "nodes": [
+    {
+      "id": "university#Student",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Student",
+        "rdf-schema#comment": "A university student"
+      }
+    },
+    {
+      "id": "university#Professor",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Professor",
+        "rdf-schema#comment": "A university professor"
+      }
+    },
+    {
+      "id": "university#Course",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Course",
+        "rdf-schema#comment": "A university course"
+      }
+    },
+    {
+      "id": "university#Department",
+      "labels": [
+        "Class",
+        "Class"
+      ],
+      "properties": {
+        "rdf-schema#label": "Department",
+        "rdf-schema#comment": "A university department"
+      }
+    },
+    {
+      "id": "university",
+      "labels": [
+        "Individual",
+        "owl#Ontology"
+      ],
+      "properties": {}
+    },
+    {
+      "id": "university#enrolledIn",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "enrolled in",
+        "rdf-schema#domain": "http://example.org/university#Student",
+        "rdf-schema#range": "http://example.org/university#Course"
+      }
+    },
+    {
+      "id": "university#teaches",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "teaches",
+        "rdf-schema#domain": "http://example.org/university#Professor",
+        "rdf-schema#range": "http://example.org/university#Course"
+      }
+    },
+    {
+      "id": "university#belongsTo",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "belongs to",
+        "rdf-schema#domain": "http://example.org/university#Student",
+        "rdf-schema#range": "http://example.org/university#Department"
+      }
+    },
+    {
+      "id": "university#supervises",
+      "labels": [
+        "Individual",
+        "owl#ObjectProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "supervises",
+        "rdf-schema#domain": "http://example.org/university#Professor",
+        "rdf-schema#range": "http://example.org/university#Student"
+      }
+    },
+    {
+      "id": "university#studentId",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "student ID",
+        "rdf-schema#domain": "http://example.org/university#Student",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "university#gpa",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "GPA",
+        "rdf-schema#domain": "http://example.org/university#Student",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#float"
+      }
+    },
+    {
+      "id": "university#courseCode",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "course code",
+        "rdf-schema#domain": "http://example.org/university#Course",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "university#credits",
+      "labels": [
+        "Individual",
+        "owl#DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "credits",
+        "rdf-schema#domain": "http://example.org/university#Course",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    },
+    {
+      "id": "university#john_doe",
+      "labels": [
+        "Individual",
+        "university#Student"
+      ],
+      "properties": {
+        "university#studentId": "S001",
+        "university#gpa": "3.8",
+        "university#enrolledIn": "http://example.org/university#cs101"
+      }
+    },
+    {
+      "id": "university#cs101",
+      "labels": [
+        "Individual",
+        "university#Course"
+      ],
+      "properties": {
+        "university#courseCode": "CS101",
+        "university#credits": "3"
+      }
+    },
+    {
+      "id": "university#dr_smith",
+      "labels": [
+        "Individual",
+        "university#Professor"
+      ],
+      "properties": {
+        "university#name": "Dr. Smith",
+        "university#teaches": "http://example.org/university#cs101",
+        "university#supervises": "http://example.org/university#john_doe"
+      }
+    },
+    {
+      "id": "university#studentId",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "student ID",
+        "rdf-schema#domain": "http://example.org/university#Student",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "university#gpa",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "GPA",
+        "rdf-schema#domain": "http://example.org/university#Student",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#float"
+      }
+    },
+    {
+      "id": "university#courseCode",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "course code",
+        "rdf-schema#domain": "http://example.org/university#Course",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "id": "university#credits",
+      "labels": [
+        "DatatypeProperty",
+        "DatatypeProperty"
+      ],
+      "properties": {
+        "rdf-schema#label": "credits",
+        "rdf-schema#domain": "http://example.org/university#Course",
+        "rdf-schema#range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start": "university#john_doe",
+      "end": "university#cs101",
+      "type": "university#enrolledIn",
+      "properties": {}
+    },
+    {
+      "start": "university#dr_smith",
+      "end": "university#cs101",
+      "type": "university#teaches",
+      "properties": {}
+    },
+    {
+      "start": "university#dr_smith",
+      "end": "university#john_doe",
+      "type": "university#supervises",
+      "properties": {}
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+@prefix ex: <http://example.org/onto/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Person a rdfs:Class ;
+    rdfs:label "Person" .
+
+ex:colleague a rdf:Property ;
+    rdfs:label "colleague" .
+
+ex:knows a rdf:Property ;
+    rdfs:label "knows" .
+
+ex:person1 a ex:Person ;
+    ex:age 30 ;
+    ex:city "San Francisco" ;
+    ex:colleague ex:person4 ;
+    ex:knows ex:person2,
+        ex:person3 ;
+    ex:occupation "Software Engineer" ;
+    foaf:name "Alice Johnson" .
+
+ex:person2 a ex:Person ;
+    ex:age 35 ;
+    ex:city "New York" ;
+    ex:knows ex:person3,
+        ex:person4 ;
+    ex:occupation "Data Scientist" ;
+    foaf:name "Bob Smith" .
+
+ex:person3 a ex:Person ;
+    ex:age 28 ;
+    ex:city "San Francisco" ;
+    ex:colleague ex:person4 ;
+    ex:occupation "Product Manager" ;
+    foaf:name "Carol Davis" .
+
+ex:person4 a ex:Person ;
+    ex:age 32 ;
+    ex:city "Seattle" ;
+    ex:occupation "Software Engineer" ;
+    foaf:name "David Wilson" .
+
